@@ -1,0 +1,570 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="xMZYt4TleTGCAFFsAZb4">
+    <mxGraphModel dx="-2149" dy="-1552" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-1" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;fillColor=#F5F7FA;strokeColor=#9AA5B1;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=10;fontSize=16;fontColor=#333333;" value="&lt;b&gt;C4. Уровень 1: System Context&lt;/b&gt;&lt;br&gt;BLT сэндвич-сеть, пользователи и внешние системы" vertex="1">
+          <mxGeometry height="890" width="1120" x="9738.142857142855" y="4940.857142857142" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Покупатель" c4Type="Person" c4Description="Заказывает сэндвич по факсу или через интернет, в том числе с телефона" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-2">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="9978.142857142855" y="5000.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Администратор" c4Type="Person" c4Description="Задаёт общенациональные и локальные акции дня" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-3">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="10338.142857142855" y="5000.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-4" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;" target="nUASPsBOqS7BZRr0SxOH-6" value="Передаёт заказ на доставку">
+          <mxGeometry relative="1" x="0.2226" y="-26" as="geometry">
+            <mxPoint x="8" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="BLT сэндвич-сеть" c4Type="Software System" c4Description="Заказ сэндвичей, акции, оплата и доставка" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-5">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#1061B0;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="10138.142857142855" y="5290.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Курьер" c4Type="Person" c4Description="Доставляет заказ покупателю и принимает оплату при вручении" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-6">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#6C6477;strokeColor=#4D4D4D;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="10048.142857142855" y="5585.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-7" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-5" value="Оформляет заказ, &lt;br&gt;может оплатить онлайн">
+          <mxGeometry relative="1" x="0.1039" y="16" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-8" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-5" value="Задаёт акции">
+          <mxGeometry relative="1" x="-0.087" y="-15" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="10598.142857142855" y="5290.857142857142" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Сервис рассылки уведомлений" c4Type="Software System" c4Description="Внешняя система, доставляет уведомления покупателю" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-9">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="10578.142857142855" y="5645.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-10" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-9" value="Отправляет время. При самовывозе ещё схему проезда, &lt;br&gt;при доставке — время приезда курьера">
+          <mxGeometry relative="1" x="-0.3162" y="20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-11" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-12" value="Запрашивает схему проезда до кафе">
+          <mxGeometry relative="1" x="0.2769" y="27" as="geometry">
+            <mxPoint x="21" y="9" as="offset" />
+            <mxPoint x="10198.142857142855" y="5420.857142857142" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Google Maps" c4Type="Software System" c4Description="Внешняя система, строит схему проезда" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-12">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="10288.142857142855" y="5645.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Платёжный провайдер" c4Type="Software System" c4Description="Внешняя система, проводит онлайн-оплату заказа" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-13">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;roundedPerimeter=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="9768.142857142855" y="5650.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-14" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-13" value="Проводит онлайн-оплату">
+          <mxGeometry relative="1" x="-0.3148" y="-21" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-15" parent="1" style="rounded=1;arcSize=1;whiteSpace=wrap;html=1;fillColor=#F5F7FA;strokeColor=#9AA5B1;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=10;fontSize=16;fontColor=#333333;" value="&lt;b&gt;C4. Уровень 2: Container&lt;/b&gt;&lt;br&gt;Контейнеры внутри BLT сэндвич-сети: приложения, микросервисы и их базы данных" vertex="1">
+          <mxGeometry height="1920" width="1920" x="10928.142857142855" y="4940.857142857142" as="geometry" />
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-16" parent="1" style="rounded=1;arcSize=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;dashed=1;dashPattern=8 4;strokeWidth=2;verticalAlign=bottom;align=left;spacingLeft=12;spacingBottom=8;fontSize=12;fontColor=#333333;" value="&lt;b&gt;BLT сэндвич-сеть&lt;/b&gt;&lt;br&gt;[Software System]" vertex="1">
+          <mxGeometry height="1230" width="1860" x="10958.142857142855" y="5210.857142857142" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Покупатель" c4Type="Person" c4Description="Заказывает сэндвич по факсу или через интернет, в том числе с телефона" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-17">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="11618.142857142855" y="4970.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Администратор" c4Type="Person" c4Description="Задаёт общенациональные и локальные акции дня" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-18">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="12248.142857142855" y="4970.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Веб-приложение BLT" c4Type="Container" c4Description="Заказ через интернет и с телефона: выбор сэндвича, адрес доставки, оплата" c4Technology="React" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-19">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="11448.142857142855" y="5240.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Приём факсов" c4Type="Container" c4Description="Принимает заказы по факсу и передаёт их в сервис заказов" c4Technology="Java, Spring Boot" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-20">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="11758.142857142855" y="5240.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Админка акций" c4Type="Container" c4Description="Интерфейс администратора для создания акций" c4Technology="React" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-21">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="12228.142857142855" y="5240.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Каталог" c4Type="Container" c4Description="Сэндвичи и цены, одни на всю сеть" c4Technology="Java, Spring Boot" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-22">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="10978.142857142855" y="5560.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="БД каталога" c4Type="Container" c4Description="Сэндвичи и цены" c4Technology="PostgreSQL" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-23">
+          <mxCell parent="1" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="90" width="160" x="11018.142857142855" y="5780.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Заказы" c4Type="Container" c4Description="Создаёт заказ, считает время, хранит адрес доставки и факт онлайн-оплаты, запрашивает маршрут и публикует «заказ создан»" c4Technology="Java, Spring Boot" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-24">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="11758.142857142855" y="5650.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="БД заказов" c4Type="Container" c4Description="Заказы и их статусы" c4Technology="PostgreSQL" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-25">
+          <mxCell parent="1" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="90" width="160" x="12043.142857142855" y="5755.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Акции" c4Type="Container" c4Description="Хранит общенациональные и локальные акции дня, отдаёт действующие для кафе" c4Technology="Java, Spring Boot" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-26">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="12248.142857142855" y="5650.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="БД акций" c4Type="Container" c4Description="Акции, вид, кафе, дата" c4Technology="PostgreSQL" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-27">
+          <mxCell parent="1" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="90" width="160" x="12598.142857142855" y="5665.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Адрес" c4Type="Container" c4Description="Адрес кафе и признак, возит ли оно доставку" c4Technology="Java, Spring Boot" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-28">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="11458.142857142855" y="5530.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="БД адресов" c4Type="Container" c4Description="Адреса кафе и признак доставки" c4Technology="PostgreSQL" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-29">
+          <mxCell parent="1" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="90" width="160" x="11248.142857142855" y="5545.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Доставка" c4Type="Container" c4Description="Отправляет курьера, если кафе возит доставку, и фиксирует оплату при вручении" c4Technology="Java, Spring Boot" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-30">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="11608.142857142855" y="6243.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="БД доставок" c4Type="Container" c4Description="Доставки и адрес покупателя" c4Technology="PostgreSQL" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-31">
+          <mxCell parent="1" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="90" width="160" x="11968.142857142855" y="6258.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Платёжный провайдер" c4Type="Software System" c4Description="Внешняя система, проводит онлайн-оплату заказа" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-32">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="11348.142857142855" y="6600.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Курьер" c4Type="Person" c4Description="Доставляет заказ покупателю и принимает оплату при вручении" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-33">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#6C6477;strokeColor=#4D4D4D;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="11628.142857142855" y="6570.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис рассылки уведомлений" c4Type="Software System" c4Description="Внешняя система, доставляет уведомления покупателю" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-34">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="12048.142857142855" y="6600.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Google Maps" c4Type="Software System" c4Description="Внешняя система, строит схему проезда" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-35">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="12348.142857142855" y="6600.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-36" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-19" value="&lt;b&gt;Оформляет заказ, может оплатить онлайн&lt;/b&gt;&lt;br&gt;[HTTPS]">
+          <mxGeometry relative="1" x="0.2683" y="-15" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-37" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-20" value="&lt;b&gt;Отправляет заказ&lt;/b&gt;&lt;br&gt;[Факс]">
+          <mxGeometry relative="1" x="-0.0222" y="15" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-38" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-21" value="&lt;b&gt;Задаёт акции&lt;/b&gt;&lt;br&gt;[HTTPS]">
+          <mxGeometry relative="1" x="-0.5" y="40" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-39" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-22" value="&lt;b&gt;Получает сэндвичи и цены&lt;/b&gt;&lt;br&gt;[REST]">
+          <mxGeometry relative="1" x="0.4903" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="11448.142857142855" y="5450.857142857142" as="sourcePoint" />
+            <mxPoint x="11358.142857142855" y="5450.857142857142" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-40" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-54" value="&lt;b&gt;Запросы покупателя: каталог и заказ&lt;/b&gt;&lt;br&gt;[REST]">
+          <mxGeometry relative="1" x="0.2749" y="71" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="11568.142857142855" y="5461.857142857142" />
+            </Array>
+            <mxPoint x="11498.142857142855" y="5380.857142857142" as="sourcePoint" />
+            <mxPoint x="11728.142857142855" y="5549.857142857142" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-41" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.518;entryY=0.008;entryDx=0;entryDy=0;entryPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-54" value="&lt;b&gt;Создаёт заказ&lt;/b&gt;&lt;br&gt;[REST]">
+          <mxGeometry relative="1" x="-0.1412" y="56" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="11881.742857142855" y="5360.857142857142" />
+              <mxPoint x="11881.742857142855" y="5360.857142857142" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-42" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="nUASPsBOqS7BZRr0SxOH-54" value="&lt;b&gt;Создаёт акцию&lt;/b&gt;&lt;br&gt;[REST]">
+          <mxGeometry relative="1" x="-0.9185" y="-50" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="12348.142857142855" y="5461.857142857142" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-43" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-22" value="&lt;b&gt;Проверяет сэндвич и цену&lt;/b&gt;&lt;br&gt;[REST]">
+          <mxGeometry relative="1" x="0.1579" y="-20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-44" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-35" value="&lt;b&gt;Запрашивает схему проезда до кафе&lt;/b&gt;&lt;br&gt;[HTTPS]">
+          <mxGeometry relative="1" x="-0.7676" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="11938.142857142855" y="5890.857142857142" />
+              <mxPoint x="12468.142857142855" y="5890.857142857142" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-45" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-32" value="&lt;b&gt;Проводит онлайн-оплату&lt;/b&gt;&lt;br&gt;[HTTPS]">
+          <mxGeometry relative="1" x="0.1714" as="geometry">
+            <Array as="points">
+              <mxPoint x="11818.142857142855" y="5890.857142857142" />
+              <mxPoint x="11528.142857142855" y="5890.857142857142" />
+              <mxPoint x="11528.142857142855" y="6673.857142857142" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-46" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;" target="nUASPsBOqS7BZRr0SxOH-33" value="&lt;b&gt;Передаёт заказ и адрес. Курьер сообщает оплату при вручении&lt;/b&gt;&lt;br&gt;[Приложение курьера]">
+          <mxGeometry relative="1" x="0.0968" y="-49" as="geometry">
+            <mxPoint x="4" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-47" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-34" value="&lt;b&gt;Читает «заказ создан»: время, при самовывозе схему проезда,&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;b&gt;при доставке время приезда курьера&lt;/b&gt;&lt;br&gt;[Kafka]&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.5376" y="41" as="geometry">
+            <mxPoint x="-11" y="-28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-48" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-23" value="&lt;b&gt;Читает и пишет&lt;/b&gt;&lt;br&gt;[JDBC]">
+          <mxGeometry relative="1" x="-0.2878" as="geometry" />
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-49" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-25" value="&lt;b&gt;Читает и пишет&lt;/b&gt;&lt;br&gt;[JDBC]">
+          <mxGeometry relative="1" x="-0.1765" y="-20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-50" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-27" value="&lt;b&gt;Читает и пишет&lt;/b&gt;&lt;br&gt;[JDBC]">
+          <mxGeometry relative="1" x="-0.0769" y="20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-51" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-29" value="&lt;b&gt;Читает и пишет&lt;/b&gt;&lt;br&gt;[JDBC]">
+          <mxGeometry relative="1" y="-20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-52" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-31" value="&lt;b&gt;Читает и пишет&lt;/b&gt;&lt;br&gt;[JDBC]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-53" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-26" value="&lt;b&gt;Получает действующие акции кафе&lt;/b&gt;&lt;br&gt;[REST]">
+          <mxGeometry relative="1" x="-0.12" y="20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="API Gateway" c4Type="Container" c4Technology="Spring Cloud Gateway" c4Description="Единая точка входа: маршрутизация запросов к сервисам" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%:&amp;nbsp;%c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-54">
+          <mxCell parent="1" style="shape=hexagon;size=50;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;rounded=1;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=12;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;points=[[0.5,0,0],[1,0.25,1],[1,0.5,0],[1,0.75,1],[0.5,1,0],[0,0.75,1],[0,0.5,0],[0,0.25,1]];resizable=0;" vertex="1">
+            <mxGeometry height="170" width="200" x="11778.142857142855" y="5410.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-55" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-24" value="&lt;b&gt;Создаёт заказ&lt;/b&gt;&lt;br&gt;[REST]">
+          <mxGeometry relative="1" x="-0.4286" y="-50" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-56" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;" target="nUASPsBOqS7BZRr0SxOH-28" value="&lt;b&gt;Получает кафе: адрес и доставка&lt;/b&gt;&lt;br&gt;[REST]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-57" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-26" value="&lt;b&gt;Создаёт акцию&lt;/b&gt;&lt;br&gt;[REST]">
+          <mxGeometry relative="1" x="-0.6407" y="19" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Кэш каталога" c4Type="Container" c4Technology="Redis" c4Description="Сэндвичи и цены: часто читаются, редко меняются" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-58">
+          <mxCell parent="1" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="100" width="170" x="11013.142857142855" y="5333.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Кэш акций" c4Type="Container" c4Technology="Redis" c4Description="Действующие акции дня по кафе" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-59">
+          <mxCell parent="1" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="100" width="170" x="12486.142857142855" y="5460.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Брокер сообщений" c4Type="Container" c4Technology="Kafka" c4Description="Событие «заказ создан»: его читают доставка и рассылка" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-60">
+          <mxCell parent="1" style="shape=cylinder3;size=14;direction=south;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="110" width="260" x="11748.142857142855" y="6013.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-61" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-58" value="&lt;b&gt;Читает и обновляет кэш&lt;/b&gt;&lt;br&gt;[Redis]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-62" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelPadding=0 4;exitX=0.75;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-59" value="&lt;b&gt;Читает и обновляет кэш&lt;/b&gt;&lt;br&gt;[Redis]">
+          <mxGeometry relative="1" x="-0.2314" as="geometry" />
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-63" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-60" value="&lt;b&gt;Публикует «заказ создан»&lt;/b&gt;&lt;br&gt;[Kafka]">
+          <mxGeometry relative="1" x="0.4815" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-64" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelPadding=0 4;exitX=0;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-28" value="&lt;b&gt;Адрес кафе и признак доставки&lt;/b&gt;&lt;br&gt;[REST]">
+          <mxGeometry relative="1" x="0.104" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="11648.142857142855" y="5680.857142857142" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-65" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-60" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-30" value="&lt;b&gt;Читает «заказ создан», доставка нужна&lt;/b&gt;&lt;br&gt;[Kafka]">
+          <mxGeometry relative="1" x="0.3333" y="-23" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-66" parent="1" style="rounded=1;arcSize=1;whiteSpace=wrap;html=1;fillColor=#F5F7FA;strokeColor=#9AA5B1;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=10;fontSize=16;fontColor=#333333;" value="&lt;b&gt;C4. Уровень 3: Component. Акции&lt;/b&gt;&lt;br&gt;Компоненты внутри сервиса Акции" vertex="1">
+          <mxGeometry height="603" width="610" x="12995.142857142855" y="4870.857142857142" as="geometry" />
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-67" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-71" value="Создать или получить акцию">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="API Controller" c4Type="Component" c4Technology="Spring MVC" c4Description="Принимает создание акции и запрос действующих акций" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-68">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="13165.142857142855" y="4950.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-69" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-73" value="Сохранить акцию">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-70" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-77" value="Прочитать действующие акции">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Promotion Service" c4Type="Component" c4Technology="Spring" c4Description="Решает, акция на одно кафе или на все, и гасит её в конце дня" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-71">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="13165.142857142855" y="5120.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-72" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-74" value="Читает и пишет">
+          <mxGeometry relative="1" x="0.4" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Promotion Repository" c4Type="Component" c4Technology="Spring Data JPA" c4Description="Читает и пишет акции в PostgreSQL" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-73">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="13025.142857142855" y="5290.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="БД акций" c4Type="Container" c4Technology="PostgreSQL" c4Description="Акции, вид, кафе, дата" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-74">
+          <mxCell parent="1" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="90" width="160" x="13065.142857142855" y="5520.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Кэш акций" c4Type="Container" c4Technology="Redis" c4Description="Действующие акции дня по кафе" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-75">
+          <mxCell parent="1" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="100" width="170" x="13360.142857142855" y="5510.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-76" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-75" value="Читает и обновляет кэш">
+          <mxGeometry relative="1" x="0.54" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Promotion Cache" c4Type="Component" c4Technology="Spring Data Redis" c4Description="Отдаёт действующие акции дня и сбрасывает кэш при изменении" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-77">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="13325.142857142855" y="5290.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-78" parent="1" style="rounded=1;arcSize=1;whiteSpace=wrap;html=1;fillColor=#F5F7FA;strokeColor=#9AA5B1;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=10;fontSize=16;fontColor=#333333;" value="&lt;b&gt;C4. Уровень 3: Component. Каталог&lt;/b&gt;&lt;br&gt;Компоненты внутри сервиса Каталог" vertex="1">
+          <mxGeometry height="603" width="610" x="12995.142857142855" y="5873.857142857142" as="geometry" />
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-79" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-80" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-83" value="Создать или получить сэндвич">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="API Controller" c4Type="Component" c4Technology="Spring MVC" c4Description="Принимает запрос сэндвичей и цен и сохранение изменений каталога" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-80">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="13165.142857142855" y="5953.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-81" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-85" value="Сохранить сэндвич">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-82" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="nUASPsBOqS7BZRr0SxOH-89" value="Прочитать сэндвичи и цены">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Catalog Service" c4Type="Component" c4Technology="Spring" c4Description="Отдаёт сэндвичи и цены" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-83">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="13165.142857142855" y="6123.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-84" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-86" value="Читает и пишет">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Catalog Repository" c4Type="Component" c4Technology="Spring Data JPA" c4Description="Читает и пишет каталог в PostgreSQL" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-85">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="13025.142857142855" y="6293.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="БД каталога" c4Type="Container" c4Technology="PostgreSQL" c4Description="Сэндвичи и цены" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-86">
+          <mxCell parent="1" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="90" width="160" x="13065.142857142855" y="6523.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Кэш каталога" c4Type="Container" c4Technology="Redis" c4Description="Сэндвичи и цены: часто читаются, редко меняются" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-87">
+          <mxCell parent="1" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="100" width="170" x="13360.142857142855" y="6513.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-88" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-89" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-87" value="Читает и обновляет кэш">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Catalog Cache" c4Type="Component" c4Technology="Spring Data Redis" c4Description="Отдаёт каталог из кэша и сбрасывает его при изменении" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-89">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="13325.142857142855" y="6293.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-90" parent="1" style="rounded=1;arcSize=1;whiteSpace=wrap;html=1;fillColor=#F5F7FA;strokeColor=#9AA5B1;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=10;fontSize=16;fontColor=#333333;" value="&lt;b&gt;C4. Уровень 3: Component. Доставка&lt;/b&gt;&lt;br&gt;Компоненты внутри сервиса Доставка" vertex="1">
+          <mxGeometry height="580" width="410" x="13880.002857142856" y="5969.9971428571425" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="БД доставки" c4Type="Container" c4Technology="PostgreSQL" c4Description="Доставки, адрес покупателя, статус" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-91">
+          <mxCell parent="1" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="90" width="160" x="14010.002857142856" y="6599.9971428571425" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-92" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-93" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-95" value="Событие «заказ создан»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Kafka Listener" c4Type="Component" c4Technology="Spring Kafka" c4Description="Читает из брокера событие, что заказ создан и нужна доставка" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-93">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="13970.002857142856" y="6049.9971428571425" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-94" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-95" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-97" value="Сохранить доставку">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Delivery Service" c4Type="Component" c4Technology="Spring" c4Description="Отправляет курьера с заказом и адресом и фиксирует оплату при вручении" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-95">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="13970.002857142856" y="6209.9971428571425" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-96" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-97" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-91" value="Читает и пишет">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Delivery Repository" c4Type="Component" c4Technology="Spring Data JPA" c4Description="Пишет доставку и адрес покупателя в PostgreSQL" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-97">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="13970.002857142856" y="6379.9971428571425" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-98" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-95" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.505;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-99" value="Передаёт заказ и адрес">
+          <mxGeometry relative="1" x="-0.05" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Курьер" c4Type="Person" c4Description="Доставляет заказ покупателю и принимает оплату при вручении" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-99">
+          <mxCell parent="1" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#6C6477;strokeColor=#4D4D4D;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;resizable=0;" vertex="1">
+            <mxGeometry height="180" width="200" x="14331.002857142856" y="6359.9971428571425" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-100" parent="1" style="rounded=1;arcSize=1;whiteSpace=wrap;html=1;fillColor=#F5F7FA;strokeColor=#9AA5B1;dashed=1;verticalAlign=top;align=left;spacingLeft=16;spacingTop=10;fontSize=16;fontColor=#333333;" value="&lt;b&gt;C4. Уровень 3: Component. Заказы&lt;/b&gt;&lt;br&gt;Компоненты внутри сервиса Заказы" vertex="1">
+          <mxGeometry height="760" width="640" x="14080.002857142856" y="4870.857142857142" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="БД заказов" c4Type="Container" c4Technology="PostgreSQL" c4Description="Заказ: сэндвич, кафе, время, адрес доставки, оплачен онлайн или нет" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-101">
+          <mxCell parent="1" style="shape=cylinder3;size=12;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;labelBackgroundColor=none;fillColor=#23A2D9;fontSize=11;fontColor=#ffffff;align=center;strokeColor=#0E7DAD;metaEdit=1;" vertex="1">
+            <mxGeometry height="90" width="160" x="14180.002857142856" y="5680.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-102" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-108" value="Создать заказ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="API Controller" c4Type="Component" c4Technology="Spring MVC" c4Description="Принимает создание заказа с сайта и по факсу" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-103">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="14140.002857142856" y="4980.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-104" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-108" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-110" value="Сохранить заказ">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-105" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-108" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="nUASPsBOqS7BZRr0SxOH-112" value="Проводит онлайн-оплату, HTTPS">
+          <mxGeometry relative="1" x="0.5429" y="14" as="geometry">
+            <mxPoint x="11" y="-4" as="offset" />
+            <Array as="points">
+              <mxPoint x="14040.002857142856" y="5265.857142857142" />
+              <mxPoint x="14040.002857142856" y="5368.357142857142" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-106" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-108" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="nUASPsBOqS7BZRr0SxOH-113" value="Сэндвич и цена, REST">
+          <mxGeometry relative="1" x="0.5514" y="-25" as="geometry">
+            <mxPoint x="-5" y="-16" as="offset" />
+            <Array as="points">
+              <mxPoint x="14040.002857142856" y="5200.857142857142" />
+              <mxPoint x="14040.002857142856" y="5093.357142857142" />
+            </Array>
+            <mxPoint x="14010.002857142856" y="5080.857142857142" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-107" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-108" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-114" value="Акция дня, REST">
+          <mxGeometry relative="1" y="-13" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Order Service" c4Type="Component" c4Technology="Spring" c4Description="Берёт сэндвич и цену из Каталога, адрес кафе из Адреса, акцию из Акций, сохраняет заказ, проводит онлайн-оплату и публикует «заказ создан»" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-108">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="140" width="240" x="14140.002857142856" y="5160.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-109" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-110" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-101" value="Читает и пишет">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Order Repository" c4Type="Component" c4Technology="Spring Data JPA" c4Description="Пишет заказы в PostgreSQL" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-110">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="14140.002857142856" y="5450.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Kafka Publisher" c4Type="Component" c4Technology="Spring Kafka" c4Description="Публикует в брокер событие «заказ создан»" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-111">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#63BEF2;fontColor=#ffffff;align=center;arcSize=6;strokeColor=#2086C9;metaEdit=1;resizable=0;roundedPerimeter=1;" vertex="1">
+            <mxGeometry height="120" width="240" x="14420.002857142856" y="5450.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Платёжный провайдер" c4Type="Software System" c4Description="Внешняя система, проводит онлайн-оплату" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-112">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;" vertex="1">
+            <mxGeometry height="110" width="240" x="13740.002857142856" y="5340.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис Каталог" c4Type="Container" c4Technology="Spring Boot" c4Description="Внешний сервис: сэндвичи и цены" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-113">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;" vertex="1">
+            <mxGeometry height="110" width="240" x="13740.002857142856" y="5010.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сервис Акции" c4Type="Container" c4Technology="Spring Boot" c4Description="Внешний сервис: национальная и локальная акция дня" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#E6E6E6&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="nUASPsBOqS7BZRr0SxOH-114">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#23A2D9;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#0E7DAD;metaEdit=1;resizable=0;" vertex="1">
+            <mxGeometry height="110" width="240" x="13740.002857142856" y="5175.857142857142" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="nUASPsBOqS7BZRr0SxOH-115" edge="1" parent="1" source="nUASPsBOqS7BZRr0SxOH-108" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="nUASPsBOqS7BZRr0SxOH-111" value="Публикует «заказ создан»">
+          <mxGeometry relative="1" x="-0.5789" y="13" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
