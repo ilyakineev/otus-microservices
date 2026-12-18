@@ -16,8 +16,7 @@ spec:
                 port:
                   number: 8000
 ---
-# Звёздочка: rewrite /otusapp/kineev/* → /*. Отдельный Ingress,
-# чтобы rewrite-target не ломал /health.
+# rewrite на отдельном ingress, иначе /health тоже переписывается
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:

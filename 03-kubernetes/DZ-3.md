@@ -1,84 +1,56 @@
-# ДЗ-3. Основы работы с Kubernetes
+# ДЗ-3. Kubernetes
 
-Минимальный сервис — **catalog** из учебного проекта BLT (порт 8000, `GET /health/` → `{"status":"OK"}`). Код и Dockerfile — в живом репозитории catalog и в [ДЗ-2](../02-docker-образ-приложения).
+Тот же catalog, что в ДЗ-2. Порт 8000, `GET /health/` отдаёт `{"status":"OK"}`.
 
-## Шаг 1. Сервис
+Образ: https://hub.docker.com/r/kineevdoker/blt-catalog  
+тег `0.2.0`, public, собирал `--platform linux/amd64` (у меня Mac arm64).
 
-Уже есть: `HealthController` отвечает на `/health` и `/health/`.
+## Манифесты
 
-## Шаг 2. Образ linux/amd64 → Docker Hub
-
-Публичный репозиторий, иначе проверяющий не стянет образ (в манифесте нет `imagePullSecrets`).
-
-Из каталога `blt/catalog`:
+Лежат в `k8s/`. Deployment + Service + Ingress, реплик 2, пробы на `/health/`.
 
 ```bash
-docker build --platform linux/amd64 -t kineevdoker/blt-catalog:0.2.0 .
-docker push kineevdoker/blt-catalog:0.2.0
+kubectl apply -f k8s/
 ```
 
-## Шаг 3. Манифесты
+Хост в Ingress: `arch.homework`, класс `nginx`.
 
-Одна директория: [k8s/](k8s/). `kubectl apply -f k8s/` поднимает Deployment (2 реплики, пробы на `/health/`), Service и два Ingress.
+Со звёздочкой: `curl http://arch.homework/otusapp/kineev/health` должен попадать в тот же `/health`. Rewrite повесил на второй Ingress — если аннотацию повесить на первый, ломается обычный `/health`.
 
-- Хост: `arch.homework`
-- `ingressClassName: nginx`
-- `http://arch.homework/health` → catalog
-- звёздочка: `http://arch.homework/otusapp/kineev/health` → rewrite на `/health`
+## Ingress контроллер
 
-Rewrite вынесен во второй Ingress (`catalog-otusapp`): аннотация `rewrite-target` действует на весь объект и иначе ломает `/health`.
-
-Контроллер — Helm, не addon minikube. Values: [nginx-ingress.yaml](nginx-ingress.yaml).
+Как в задании, не addon minikube. Values — `nginx-ingress.yaml`.
 
 ```bash
-kubectl create namespace m
-helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx/
-helm repo update
-helm install nginx ingress-nginx/ingress-nginx --namespace m -f nginx-ingress.yaml
+kubectl create namespace m && helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx/ && helm repo update && helm install nginx ingress-nginx/ingress-nginx --namespace m -f nginx-ingress.yaml
 ```
 
-`/etc/hosts` (рекомендация курса — IP minikube):
+hosts:
 
 ```bash
 echo "$(minikube ip) arch.homework" | sudo tee -a /etc/hosts
 ```
 
-На Mac с драйвером docker `minikube ip` часто недоступен с хоста. Тогда `127.0.0.1 arch.homework` и проброс порта контроллера на 80, как на живом стенде BLT:
+У меня docker-драйвер, с Mac `minikube ip` не открывается, поэтому в hosts `127.0.0.1` и port-forward на 80:
 
 ```bash
 sudo kubectl -n m port-forward svc/nginx-ingress-nginx-controller 80:80
 ```
 
-Если рядом крутится BLT (`namespace blt`, Ingress `blt-ingress` на том же хосте) — пути `/health` пересекаются. Для сдачи проверяющий применяет только эти манифесты. Локально либо чистый minikube, либо временно `kubectl -n blt delete ingress blt-ingress`.
-
-Применение:
+## Проверка
 
 ```bash
-kubectl apply -f k8s/
-kubectl rollout status deploy/catalog
+curl http://arch.homework/health
+curl http://arch.homework/otusapp/kineev/health
+newman run postman/catalog.postman_collection.json
 ```
 
-Проверка:
+Оба curl должны вернуть `{"status":"OK"}`.
 
-```bash
-curl -s http://arch.homework/health
-curl -s http://arch.homework/otusapp/kineev/health
-newman run postman/hw3.postman_collection.json
-```
-
-Удаление:
+## Удаление
 
 ```bash
 kubectl delete -f k8s/
 helm uninstall nginx -n m
 kubectl delete namespace m
 ```
-
-## Сдача
-
-0. PR в GitHub: https://github.com/ilyakineev/otus-microservices — каталог `03-kubernetes/k8s/`.
-
-1. URL:
-
-   - http://arch.homework/health
-   - http://arch.homework/otusapp/kineev/health
