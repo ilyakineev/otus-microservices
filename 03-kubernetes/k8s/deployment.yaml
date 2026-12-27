@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: catalog
-          image: kineevdoker/blt-catalog:0.2.0
+          image: kineevdoker/blt-catalog:0.3.0
           ports:
             - containerPort: 8000
           readinessProbe:
